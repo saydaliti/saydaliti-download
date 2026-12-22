@@ -1,0 +1,17 @@
+{
+  "name": "saydaliti-download",
+  "private": true,
+  "version": "1.0.0",
+  "description": "صيدليتي — صفحة التحميل الخاصة download.saydaliti.site: لينك لكل عميل. صفحة ثابتة على GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && tsc --noEmit -p tsconfig.node.json && vite build",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p tsconfig.node.json"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  }
+}

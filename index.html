@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <!--CSP-->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="theme-color" content="#224e35" />
+    <meta name="color-scheme" content="light" />
+    <title>صيدليتي — تحميل البرنامج</title>
+    <meta name="description" content="صفحة تحميل برنامج صيدليتي لويندوز وأندرويد. بتفتح باللينك اللي وصلك من صيدليتي." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_EG" />
+    <meta property="og:site_name" content="صيدليتي" />
+    <meta property="og:title" content="صيدليتي — تحميل البرنامج" />
+    <meta property="og:description" content="لينك تحميل خاص بيك: نسخة ويندوز ونسخة أندرويد وخطوات التثبيت." />
+    <meta property="og:image" content="https://saydaliti.site/og.jpg" />
+    <link rel="icon" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="wrap">
+        <span class="logo"><img src="./logo-mark.png" alt="" width="36" height="36" />صيدليتي</span>
+        <a class="help" data-wa="help" href="https://wa.me/201006986920" target="_blank" rel="noopener noreferrer">محتاج مساعدة؟</a>
+      </div>
+    </header>
+
+    <main class="wrap" id="main">
+      <p class="status" id="loading" role="status">بنفتح اللينك…</p>
+
+      <!-- no link, or a link that no longer works -->
+      <section class="gate" id="gate" hidden>
+        <h1 id="gate-title">اكتب كود التحميل</h1>
+        <p class="gate-text" id="gate-text" role="alert"></p>
+        <form id="code-form" novalidate>
+          <label for="code">الكود موجود في رسالة الواتساب اللي وصلتك من صيدليتي</label>
+          <input id="code" name="code" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="2000" placeholder="XXXX-XXXX-XXXX" />
+          <button class="btn primary big" type="submit">افتح التحميل</button>
+        </form>
+        <p class="gate-ask">مش معاك كود؟ <a data-wa="ask" href="https://wa.me/201006986920" target="_blank" rel="noopener noreferrer">اطلبه واتساب</a></p>
+      </section>
+
+      <!-- a working link -->
+      <div id="ready" hidden>
+        <section class="intro">
+          <h1 id="hello">حمّل صيدليتي</h1>
+          <p class="meta" id="meta"></p>
+          <p class="hint" id="hint" hidden></p>
+        </section>
+
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+
+        <div class="files" id="files">
+          <section class="file" id="box-windows" aria-labelledby="t-windows">
+            <h2 id="t-windows">ويندوز</h2>
+            <p class="for">كمبيوتر أو لابتوب، ويندوز 10 أو 11 (64 بت)</p>
+            <button class="btn primary big" type="button" data-get="windows">حمّل نسخة ويندوز</button>
+            <p class="size" data-size="windows"></p>
+            <h3>بعد ما ينزل</h3>
+            <ol>
+              <li>افتح الملف من فولدر التنزيلات.</li>
+              <li>لو ظهرت شاشة زرقا «<span dir="ltr">Windows protected your PC</span>»: دوس <b dir="ltr">More info</b> وبعدها <b dir="ltr">Run anyway</b>. بتظهر عشان البرنامج لسه جديد على ويندوز.</li>
+              <li>كمّل التثبيت لحد الآخر وافتح «صيدليتي».</li>
+            </ol>
+          </section>
+          <section class="file" id="box-android" aria-labelledby="t-android">
+            <h2 id="t-android">أندرويد</h2>
+            <p class="for">تابلت أو موبايل، أندرويد 7 أو أحدث</p>
+            <button class="btn primary big" type="button" data-get="android">حمّل نسخة أندرويد</button>
+            <p class="size" data-size="android"></p>
+            <h3>بعد ما ينزل</h3>
+            <ol>
+              <li>افتح الملف من الإشعارات أو من فولدر التنزيلات.</li>
+              <li>لو طلب إذن «تثبيت التطبيقات غير المعروفة»: اسمح للمتصفح وارجع.</li>
+              <li>لو <span dir="ltr">Play Protect</span> سألك: دوس «التثبيت على أي حال». البرنامج مش على جوجل بلاي.</li>
+            </ol>
+          </section>
+        </div>
+
+        <section class="activate" aria-labelledby="t-activate">
+          <h2 id="t-activate">التفعيل وأول دخول</h2>
+          <ol>
+            <li>أول ما البرنامج يفتح هيظهرلك <b>كود الجهاز</b>. ابعتهولنا واتساب.</li>
+            <li>هنبعتلك كود التفعيل. حطه في البرنامج.</li>
+            <li>ادخل بالكود <b dir="ltr">1</b> وكلمة المرور <b dir="ltr">12345678</b>، والبرنامج هيطلب منك تغيّرها على طول. لو عندك نسخة قديمة، ادخل بحسابك العادي.</li>
+          </ol>
+          <a class="btn wa" data-wa="activate" href="https://wa.me/201006986920" target="_blank" rel="noopener noreferrer">ابعت كود الجهاز واتساب</a>
+        </section>
+
+        <details class="check" id="check" hidden>
+          <summary>للتأكد إن الملف سليم (SHA-256)</summary>
+          <dl id="sums"></dl>
+        </details>
+      </div>
+    </main>
+
+    <footer class="foot"><a href="tel:+201006986920" dir="ltr">01006986920</a></footer>
+    <noscript><p class="wrap">الصفحة محتاجة JavaScript. كلّمنا على 01006986920 ونبعتلك البرنامج.</p></noscript>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
